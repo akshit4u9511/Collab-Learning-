@@ -65,3 +65,16 @@ Notes
 Both the frontend and backend must be running at the same time for the application to work properly. Always run npm install before using npm run dev, especially after cloning the project. Do not upload node_modules or the .env file to GitHub.
 
 Author: Akshit Sharma
+
+
+## Screenshots
+
+<p align="center">
+  <img src="chat.png.png" alt="Chat screen" width="48%" />
+  <img src="discover%20dashboard.png.png" alt="Discover dashboard" width="48%" />
+</p>
+
+<p align="center">
+  <img src="sessions.png.png" alt="Sessions screen" width="48%" />
+  <img src="student%20dashboard.png.png" alt="Student dashboard" width="48%" />
+</p>
