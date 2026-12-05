@@ -2,6 +2,31 @@ Collab-Learning
 
 Collab-Learning is a community-driven platform built to support collaborative learning and peer-to-peer skill exchange. The goal of this project is to allow users to connect, share knowledge, and grow together through practical interaction.
 
+<p align="center">
+  <img src="chat.png.png" alt="Chat screen" width="100%" />
+  <br />
+  <strong>Chat</strong>
+</p>
+
+<p align="center">
+  <img src="discover%20dashboard.png.png" alt="Discover dashboard" width="100%" />
+  <br />
+  <strong>Discover dashboard</strong>
+</p>
+
+<p align="center">
+  <img src="sessions.png.png" alt="Sessions screen" width="100%" />
+  <br />
+  <strong>Sessions</strong>
+</p>
+
+<p align="center">
+  <img src="student%20dashboard.png.png" alt="Student dashboard" width="100%" />
+  <br />
+  <strong>Student dashboard</strong>
+</p>
+
+
 Project Structure
 
 Collab-Learning/
@@ -67,14 +92,3 @@ Both the frontend and backend must be running at the same time for the applicati
 Author: Akshit Sharma
 
 
-## Screenshots
-
-<p align="center">
-  <img src="chat.png.png" alt="Chat screen" width="48%" />
-  <img src="discover%20dashboard.png.png" alt="Discover dashboard" width="48%" />
-</p>
-
-<p align="center">
-  <img src="sessions.png.png" alt="Sessions screen" width="48%" />
-  <img src="student%20dashboard.png.png" alt="Student dashboard" width="48%" />
-</p>
